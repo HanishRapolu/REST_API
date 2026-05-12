@@ -238,11 +238,3 @@ The application follows a modular MVC pattern that supports horizontal scaling:
 cd backend
 npm test
 ```
-
-## 📄 License
-
-MIT
-
-## 👨‍💻 Author
-
-Built for the Backend Developer Intern Assignment - Primetrade.ai
